@@ -1,0 +1,6 @@
+{
+  "name": "Ecovolt",
+  "description": "Reliable, affordable, and sustainable solar energy solutions for homes and businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
